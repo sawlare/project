@@ -1,38 +1,43 @@
-img {
-    width: 100px;
-    height: 100px;
+.button:hover {
+    background-color: green;
+}
+
+.input:focus {
+   border-color: red;
+}
+    
+.list:first-child {
+    font-weight: bold;
+}
+
+.list:last-child {
+    color: blue;
+}
+
+a:focus {
+    color: orange;
+
+}
+
+a:hover {
+    color: red;
+}
+p:nth-child(odd) {
     background-color: lightgray;
 }
 
-body {
-    margin: 20px;
-    font-family: Arial, sans-serif;
+p:first-child {
+    font-size: 20px;
 }
 
-h1 {
-    background-color: lightblue;
-    padding: 10px;
+p:last-child {
+    font-style: italic;
 }
 
-p {
-    background-color: lightblue;
-    padding: 10px;
+.item:first-child:hover {
+    color: yellow;
 }
 
-.block-image {
-    display: block;
-    background-color: lightblue;
-}
-
-.inline-text {
-    display: inline;
-    background-color: lightblue;
-}
-
-.container {
-    display: block;
-    padding: 20px;
-    border: 2px solid green;
-    background-color: #eaffea;
-    margin-top: 20px;
+.item:last-child:focus {
+    color: blue;
 }
