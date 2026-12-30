@@ -1,43 +1,129 @@
-.button:hover {
+.item {
+    display:block;
     background-color: green;
 }
 
-.input:focus {
-   border-color: red;
+.first-item {
+    display:inline;
+    background-color: red;
 }
+
+.second-item {
+    display:flex;
+    background-color: blue;
+}
+
+.container {
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.box {
+    background-color: yellow;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.first-container {
+    display:flex;
+    background-color: orange;
+    border: 1px solid black;
     
-.list:first-child {
-    font-weight: bold;
-}
-
-.list:last-child {
-    color: blue;
-}
-
-a:focus {
-    color: orange;
 
 }
 
-a:hover {
-    color: red;
-}
-p:nth-child(odd) {
-    background-color: lightgray;
-}
-
-p:first-child {
-    font-size: 20px;
+.element {
+    display:flex;
+    flex-grow: 2;
+    flex-shrink: 1;
+    flex-basis: 100px;
+    flex: 2 1 100px;
 }
 
-p:last-child {
-    font-style: italic;
+.element {
+    display:flex;
+    flex-grow: 1;
+    flex-shrink: 2;
+    flex-basis: 150px;
+    flex: 1 2 1500px;
 }
 
-.item:first-child:hover {
-    color: yellow;
+.element {
+    display:flex;
+    flex-grow: 3;
+    flex-shrink: 2;
+    flex-basis: 200px;
+    flex: 3 2 200px;
 }
 
-.item:last-child:focus {
-    color: blue;
+.second-container {
+    display: flex;
+    height: 200px;
+    width: 200px;
+}
+
+.element{
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.element1 {
+    flex: 0 0 50%;
+    background: lightblue;
+}
+
+.element2 {
+    flex: 1;
+    background: lightgreen;
+}
+
+.element3 {
+    flex: 0 0 100px;
+    background: lightcoral;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    gap: 10px;
+    padding: 20px;
+}
+
+.menu a {
+    color: white;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.gallery-item {
+    flex: 1 1 250px;
+    background-color: red;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    box-sizing: border-box;
 }
